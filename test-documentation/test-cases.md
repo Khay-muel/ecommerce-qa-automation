@@ -1,0 +1,63 @@
+# Test Cases: SauceDemo E-commerce Application
+
+**Project:** E-commerce QA Automation 
+**Application:** https://www.saucedemo.com/  
+**Testing Type:** Manual and Automated Functional Testing
+
+## 1. Login and Authentication
+
+| ID | Test Scenario | Test Steps | Expected Result |
+|-------|-----------|---------|-----------|
+| TC001 | Login with valid credentials | Enter valid username and password, then click Login. | User is redirected to the inventory page. |
+| TC002 | Login with invalid password | Enter a valid username and incorrect password. | An appropriate authentication error is displayed. |
+| TC003 | Login with invalid username | Enter an invalid username and valid password. | An appropriate authentication error is displayed. |
+| TC004 | Login with empty fields | Click Login without entering credentials. | Required-field validation is displayed. |
+| TC005 | Login with locked-out account | Enter locked-out user credentials. | Login is prevented and an appropriate error is displayed. |
+
+## 2. Product Inventory
+
+| ID | Test Scenario | Test Steps | Expected Result |
+|----|---------------|------------|-----------------|
+| TC006 | View product inventory | Log in with valid credentials. | Available products are displayed. |
+| TC007 | Sort products by name ascending | Select Name (A to Z). | Products appear in alphabetical ascending order. |
+| TC008 | Sort products by name descending | Select Name (Z to A). | Products appear in alphabetical descending order. |
+| TC009 | Sort products by price ascending | Select Price (low to high). | Products appear from lowest to highest price. |
+| TC010 | Sort products by price descending | Select Price (high to low). | Products appear from highest to lowest price. |
+
+## 3. Shopping Cart
+
+| ID | Test Scenario | Test Steps | Expected Result |
+|----|---------------|------------|-----------------|
+| TC011 | Add one product to cart | Click Add to cart on a product. | Cart badge displays one item. |
+| TC012 | Add multiple products to cart | Add two or more products. | Cart badge reflects the correct quantity. |
+| TC013 | Remove product from inventory | Add a product, then click Remove. | Product is removed from the cart. |
+| TC014 | View cart contents | Add a product and open the cart. | Selected product and correct price are displayed. |
+| TC015 | Continue shopping | Open cart and click Continue Shopping. | User returns to the inventory page. |
+
+## 4. Checkout
+
+| ID | Test Scenario | Test Steps | Expected Result |
+|----|---------------|------------|-----------------|
+| TC016 | Proceed to checkout | Add a product and click Checkout. | Checkout information page is displayed. |
+| TC017 | Submit empty checkout details | Leave all customer fields empty and click Continue. | Required-field validation is displayed. |
+| TC018 | Submit incomplete checkout details | Enter only some required customer details and click Continue. | Appropriate validation is displayed. |
+| TC019 | Complete successful checkout | Enter valid details, review the order and finish. | Order completion confirmation is displayed. |
+| TC020 | Verify checkout order summary | Proceed to the order overview. | Selected products, prices and applicable totals are displayed correctly. |
+
+## 5. Session and Navigation
+
+| ID | Test Scenario | Test Steps | Expected Result |
+|----|---------------|------------|-----------------|
+| TC021 | Logout successfully | Open the menu and click Logout. | User is returned to the login page. |
+| TC022 | Navigate back to inventory | Open a product detail page and click Back to products. | User returns to inventory. |
+
+## Test Execution Record
+
+The following fields will be completed during test execution:
+
+- Actual Result
+- Status: Pass / Fail / Blocked / Not Run
+- Evidence
+- Defect ID (where applicable)
+
+**Important:** These are planned test cases. Their expected results must be verified against the application's actual behaviour during execution. No test should be marked Passed until it has been executed.
