@@ -39,7 +39,7 @@ The objective is to identify functional defects, validate important user journey
 ## 4. Test Environment
 
 | Component | Configuration |
-|---|---|
+|-----------|---------------|
 | Application | SauceDemo |
 | Application URL | https://www.saucedemo.com/ |
 | Automation Tool | Playwright |
@@ -89,7 +89,7 @@ The project will use a combination of:
 An initial exploratory session was completed.
 
 | Scenario | Observation |
-|---|---|
+|----------|-------------|
 | Successful login | Passed |
 | Complete purchase journey | Passed |
 | Unexpected behaviour | None observed during initial exploration |
