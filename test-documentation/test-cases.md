@@ -61,3 +61,22 @@ The following fields will be completed during test execution:
 - Defect ID (where applicable)
 
 **Important:** These are planned test cases. Their expected results must be verified against the application's actual behaviour during execution. No test should be marked Passed until it has been executed.
+
+## Login Test Execution Results
+
+**Execution Environment:** Chromium  
+**Automation Tool:** Playwright  
+**Execution Mode:** Headed and Debug
+
+| Test ID | Scenario | Result |
+|---------|----------|--------|
+| TC001 | Login with valid credentials | PASS |
+| TC002 | Login with invalid password | PASS |
+| TC003 | Login with invalid username | PASS |
+| TC004 | Login with empty credentials | PASS |
+| TC005 | Login with locked-out account | PASS |
+
+**Summary:** All five login test scenarios passed during the latest execution.
+
+**Debugging Observation:** Initial navigation attempts intermittently exceeded the default timeout. Changing the navigation wait condition to `commit`, followed by an explicit visibility assertion, resolved the issue during subsequent test execution.
+
