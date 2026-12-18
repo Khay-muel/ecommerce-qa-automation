@@ -80,3 +80,18 @@ The following fields will be completed during test execution:
 
 **Debugging Observation:** Initial navigation attempts intermittently exceeded the default timeout. Changing the navigation wait condition to `commit`, followed by an explicit visibility assertion, resolved the issue during subsequent test execution.
 
+### Inventory and Product Sorting Test Execution Results
+
+**Execution environment:** Playwright, Chromium, Windows  
+**Application:** SauceDemo  
+**Test account:** standard_user
+
+| Test ID | Test description | Actual result | Status |
+|---------|------------------|---------------|--------|
+| TC006 | Verify product inventory loads | Six products displayed successfully | PASS |
+| TC007 | Sort products by name A–Z | Products displayed in ascending alphabetical order | PASS |
+| TC008 | Sort products by name Z–A | Products displayed in descending alphabetical order | PASS |
+| TC009 | Sort products by price low–high | Products displayed in ascending price order | PASS |
+| TC010 | Sort products by price high–low | Products displayed in descending price order | PASS |
+
+**Summary:** All five inventory and sorting test cases passed without errors.
