@@ -95,3 +95,19 @@ The following fields will be completed during test execution:
 | TC010 | Sort products by price high–low | Products displayed in descending price order | PASS |
 
 **Summary:** All five inventory and sorting test cases passed without errors.
+
+### Cart Functionality Test Execution Results
+
+**Execution environment:** Playwright, Chromium, Windows  
+**Application:** SauceDemo  
+**Test account:** standard_user
+
+| Test ID | Test description | Actual result | Status |
+|---------|------------------|---------------|--------|
+| TC011 | Add a single product to the cart | Product added successfully; cart badge displayed 1 | PASS |
+| TC012 | Add multiple products to the cart | Two products added; cart badge displayed 2 | PASS |
+| TC013 | Verify products in the cart | Both selected products appeared correctly | PASS |
+| TC014 | Remove a product from the cart | Selected product removed; remaining product retained | PASS |
+| TC015 | Verify cart is empty after removing all products | All products removed and cart badge disappeared | PASS |
+
+**Summary:** All five cart functionality test cases passed without errors.
