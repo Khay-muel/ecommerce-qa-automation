@@ -111,3 +111,19 @@ The following fields will be completed during test execution:
 | TC015 | Verify cart is empty after removing all products | All products removed and cart badge disappeared | PASS |
 
 **Summary:** All five cart functionality test cases passed without errors.
+
+### Checkout Functionality Test Execution Results
+
+**Execution environment:** Playwright, Chromium, Windows  
+**Application:** SauceDemo  
+**Test account:** standard_user
+
+| Test ID | Test description | Actual result | Status |
+|---------|------------------|---------------|--------|
+| TC016 | Verify checkout information form loads | All three checkout information fields displayed correctly | PASS |
+| TC017 | Validate required checkout information | Empty submission rejected with the expected validation message | PASS |
+| TC018 | Submit valid checkout information | Valid information accepted and order overview displayed | PASS |
+| TC019 | Verify order overview and price calculations | Correct product displayed and total matched item price plus tax | PASS |
+| TC020 | Complete purchase and verify confirmation | Purchase completed and confirmation message displayed | PASS |
+
+**Summary:** All five checkout functionality test cases passed without errors.
