@@ -68,13 +68,13 @@ The following fields will be completed during test execution:
 **Automation Tool:** Playwright  
 **Execution Mode:** Headed and Debug
 
-| Test ID | Scenario | Result |
-|---------|----------|--------|
-| TC001 | Login with valid credentials | PASS |
-| TC002 | Login with invalid password | PASS |
-| TC003 | Login with invalid username | PASS |
-| TC004 | Login with empty credentials | PASS |
-| TC005 | Login with locked-out account | PASS |
+| ID | Test Scenario | Expected Result |
+|----|---------------|-----------------|
+| TC001 | Login with valid credentials | User reaches the inventory page |
+| TC002 | Login with invalid password | Error: username and password do not match any user |
+| TC003 | Login with invalid username | Error: username and password do not match any user |
+| TC004 | Login with empty credentials | Error: username is required |
+| TC005 | Login with locked-out account | Error: this user has been locked out |
 
 **Summary:** All five login test scenarios passed during the latest execution.
 
