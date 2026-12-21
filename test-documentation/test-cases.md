@@ -64,7 +64,7 @@ The following fields will be completed during test execution:
 
 ## Login Test Execution Results
 
-**Execution Environment:** Chromium  
+**Execution Environment:** Playwright, Chromium, Firefox, WebKit, Windows 
 **Automation Tool:** Playwright  
 **Execution Mode:** Headed and Debug
 
@@ -82,7 +82,7 @@ The following fields will be completed during test execution:
 
 ### Inventory and Product Sorting Test Execution Results
 
-**Execution environment:** Playwright, Chromium, Windows  
+**Execution environment:** Playwright, Chromium, Firefox, WebKit, Windows  
 **Application:** SauceDemo  
 **Test account:** standard_user
 
@@ -98,7 +98,7 @@ The following fields will be completed during test execution:
 
 ### Cart Functionality Test Execution Results
 
-**Execution environment:** Playwright, Chromium, Windows  
+**Execution environment:** Playwright, Chromium, Firefox, WebKit, Windows  
 **Application:** SauceDemo  
 **Test account:** standard_user
 
@@ -114,7 +114,7 @@ The following fields will be completed during test execution:
 
 ### Checkout Functionality Test Execution Results
 
-**Execution environment:** Playwright, Chromium, Windows  
+**Execution environment:** Playwright, Chromium, Firefox, WebKit, Windows  
 **Application:** SauceDemo  
 **Test account:** standard_user
 
@@ -130,7 +130,7 @@ The following fields will be completed during test execution:
 
 ### Navigation and Session Management Test Execution Results
 
-**Execution environment:** Playwright, Chromium, Windows  
+**Execution environment:** Playwright, Chromium, Firefox, WebKit, Windows  
 **Application:** SauceDemo  
 **Test account:** standard_user
 
@@ -154,4 +154,4 @@ The following fields will be completed during test execution:
 
 **Overall result: 22/22 test cases passed (100%).**
 
-All 22 planned test cases were successfully executed using Playwright with Chromium.
+All 22 planned test cases were successfully executed using Playwright on Chromium, Firefox and WebKit. All 22 tests passed in each browser.
