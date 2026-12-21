@@ -1,18 +1,9 @@
 
 const { test, expect } = require('@playwright/test');
+const { loginAsStandardUser } = require('../helpers/auth');
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('https://www.saucedemo.com/', {
-    waitUntil: 'commit'
-  });
-
-  await expect(page.locator('[data-test="username"]')).toBeVisible();
-
-  await page.locator('[data-test="username"]').fill('standard_user');
-  await page.locator('[data-test="password"]').fill('secret_sauce');
-  await page.locator('[data-test="login-button"]').click();
-
-  await expect(page.locator('.inventory_list')).toBeVisible();
+  await loginAsStandardUser(page);
 });
 
 test('TC021 - Verify successful logout', async ({ page }) => {

@@ -1,19 +1,8 @@
 const { test, expect } = require('@playwright/test');
+const { loginAsStandardUser } = require('../helpers/auth');
 
 test.beforeEach(async ({ page }) => {
-    //Open SauceDemo
-  await page.goto('https://www.saucedemo.com/', { waitUntil: 'commit' });
-
-  //wait for the login form
-  await expect(page.locator('[data-test="username"]')).toBeVisible();
-
-  //Log in
-  await page.locator('[data-test="username"]').fill('standard_user');
-  await page.locator('[data-test="password"]').fill('secret_sauce');
-  await page.locator('[data-test="login-button"]').click();
-
-  //confirm that the inventory page is displayed
-  await expect(page.locator('.inventory_list')).toBeVisible();
+  await loginAsStandardUser(page);
 });
 
 test('TC006 - Verify product inventory loads', async ({ page }) => {

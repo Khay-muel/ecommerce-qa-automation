@@ -43,6 +43,9 @@ ecommerce-qa-automation/
 ├── .github/
 │   └── workflows/
 │       └── playwright.yml
+|
+├── helpers/
+│   └── auth.js
 │
 ├── test-documentation/
 │   ├── test-plan.md
