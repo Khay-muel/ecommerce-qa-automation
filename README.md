@@ -1,5 +1,7 @@
 # E-commerce QA Automation Suite
 
+[![Playwright Tests](https://github.com/Khay-muel/ecommerce-qa-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/Khay-muel/ecommerce-qa-automation/actions/workflows/playwright.yml)
+
 An end-to-end web application testing project built with **Playwright and JavaScript**, using the SauceDemo e-commerce application as the test environment.
 
 This project demonstrates practical QA automation skills through functional testing of authentication, product inventory, sorting, shopping cart operations, checkout workflows, and session management.
@@ -136,11 +138,17 @@ npm run report
 
 ## Test Execution Results
 
-The complete planned test suite was successfully executed in Chromium.
+The complete suite was executed locally on all three Playwright browser engines, and every test passed.
 
-**Latest verified result: 22 of 22 tests passed.**
+| Browser  | Engine  | Tests | Result    |
+|----------|---------|-------|-----------|
+| Chromium | Blink   | 22    | 22 passed |
+| Firefox  | Gecko   | 22    | 22 passed |
+| WebKit   | WebKit  | 22    | 22 passed |
 
-Browser-specific execution is configured for Chromium, Firefox, and WebKit. Cross-browser execution remains subject to further verification.
+**Latest verified result: 22 of 22 tests passed in Chromium, Firefox, and WebKit (December 2026).**
+
+The GitHub Actions workflow also completed successfully on the latest push.
 
 ## Test Documentation
 
@@ -151,17 +159,18 @@ Additional project documentation is available in the `test-documentation` direct
 
 ## Continuous Integration
 
-A GitHub Actions workflow is included to support automated Playwright test execution.
+A GitHub Actions workflow runs the Playwright test suite automatically on every push and pull request. It installs dependencies and Playwright browsers, executes the tests, and uploads the HTML test report as a downloadable artifact.
 
 The workflow is located in:
 
 `.github/workflows/playwright.yml`
 
+The current build status is shown by the badge at the top of this README. Run history is available on the [Actions page](https://github.com/Khay-muel/ecommerce-qa-automation/actions).
+
 ## Future Improvements
 
 Potential areas for further development include:
 
-- Cross-browser test execution and validation.
 - Expanded negative and edge-case testing.
 - Improved test reporting and execution evidence.
 - Additional reusable test utilities and fixtures.
