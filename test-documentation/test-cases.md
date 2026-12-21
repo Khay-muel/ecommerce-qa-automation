@@ -127,3 +127,31 @@ The following fields will be completed during test execution:
 | TC020 | Complete purchase and verify confirmation | Purchase completed and confirmation message displayed | PASS |
 
 **Summary:** All five checkout functionality test cases passed without errors.
+
+### Navigation and Session Management Test Execution Results
+
+**Execution environment:** Playwright, Chromium, Windows  
+**Application:** SauceDemo  
+**Test account:** standard_user
+
+| Test ID | Test description | Actual result | Status |
+|---------|------------------|---------------|-------|
+| TC021 | Verify successful logout | User successfully logged out and returned to the login page | PASS |
+| TC022 | Verify inventory cannot be accessed after logout | Direct inventory access redirected to the login page | PASS |
+
+**Summary:** Both navigation and session management test cases passed successfully.
+
+### Overall Test Execution Summary
+
+| Functional area | Test cases | Passed |
+|-----------------|------------|--------|
+| Login and authentication | 5 | 5 |
+| Inventory and sorting | 5 | 5 |
+| Shopping cart | 5 | 5 |
+| Checkout | 5 | 5 |
+| Navigation and session management | 2 | 2 |
+| **Total** | **22** | **22** |
+
+**Overall result: 22/22 test cases passed (100%).**
+
+All 22 planned test cases were successfully executed using Playwright with Chromium.
